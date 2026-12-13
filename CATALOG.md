@@ -1,6 +1,6 @@
 # 共享技能目录
 
-共 137 项；源文件统一位于 `skills/<name>/`。点击名称读取完整说明，所有配套文件均保存在同一目录。
+共 142 项；源文件统一位于 `skills/<name>/`。点击名称读取完整说明，所有配套文件均保存在同一目录。
 
 如技能需要第三方 API、软件或账号，需在实际使用时单独满足；保存或安装本库不会调用这些服务。
 
@@ -14,6 +14,7 @@
 | [3d-ultra-realistic-water](skills/3d-ultra-realistic-water/SKILL.md) · `$3d-ultra-realistic-water` | Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel sky-cube and planar re… |
 | [3d-web-experience](skills/3d-web-experience/SKILL.md) · `$3d-web-experience` | Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance. |
 | [3d-wood-material](skills/3d-wood-material/SKILL.md) · `$3d-wood-material` | Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so th… |
+| [blender-web-3d](skills/blender-web-3d/SKILL.md) · `$blender-web-3d` | Work with Blender from Claude — headless CLI or the Blender MCP — to build, modify, render, and publish any 3D model as a stunning, fast Three.js/Next.js web experience (gltf-transform meshopt/KTX2, AgX colo… |
 | [premium-3d-website](skills/premium-3d-website/SKILL.md) · `$premium-3d-website` | Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, physics-based interactions, smooth animations, preloaders, and device optimization. |
 | [scroll-3d-world](skills/scroll-3d-world/SKILL.md) · `$scroll-3d-world` | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and no render credits. |
 | [spline-3d-integration](skills/spline-3d-integration/SKILL.md) · `$spline-3d-integration` | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API. |
@@ -100,6 +101,7 @@
 
 | 技能与调用名 | 用途 |
 | --- | --- |
+| [animaxxing-webgl](skills/animaxxing-webgl/SKILL.md) · `$animaxxing-webgl` | Add GSAP-driven WebGL to a site without restyling it, on one shared OGL renderer and canvas per document. Image planes track each img for a hover lens, scroll-velocity wave, wipe, glitch, dissolve, pixelatio… |
 | [anti-slop-design](skills/anti-slop-design/SKILL.md) · `$anti-slop-design` | Autonomous Principal Design Technologist. Cures vibe-coded software from AI frontend slop using curated token archetypes and 7-axis quality gating. |
 | [antialgorithm](skills/antialgorithm/SKILL.md) · `$antialgorithm` | Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics, visual style, color, poster or page layout, app… |
 | [antigravity-design-expert](skills/antigravity-design-expert/SKILL.md) · `$antigravity-design-expert` | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and 3D CSS. |
@@ -132,8 +134,11 @@
 | [learn-taste](skills/learn-taste/SKILL.md) · `$learn-taste` | Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check. |
 | [mobile-design](skills/mobile-design/SKILL.md) · `$mobile-design` | Design and review iOS, Android, React Native or Flutter interfaces for touch, accessibility, navigation, offline behavior and measured performance. Use for mobile app UI work; not a mobile compliance certifi… |
 | [mobile-native](skills/mobile-native/SKILL.md) · `$mobile-native` | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100… |
+| [qdc-quant-workflow](skills/qdc-quant-workflow/SKILL.md) · `$qdc-quant-workflow` | Standardized QDC-based quantitative research workflow ("factor generation -> strategy construction -> backtest analysis") using qdc_kit. Use whenever building factors from QDC financial statements or valuati… |
 | [quiet-luxury](skills/quiet-luxury/SKILL.md) · `$quiet-luxury` | Genre pack: quiet luxury for premium consumer products, private banking, fashion, high-end SaaS, and personal brands. Ivory and deep ink, one metal or oxblood accent, serif display with italic emphasis, thin… |
 | [redesign-existing-projects](skills/redesign-existing-projects/SKILL.md) · `$redesign-existing-projects` | Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites. |
+| [security-audit](skills/security-audit/SKILL.md) · `$security-audit` | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, o… |
+| [shader-glsl](skills/shader-glsl/SKILL.md) · `$shader-glsl` | This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or ch… |
 | [slack-gif-creator](skills/slack-gif-creator/SKILL.md) · `$slack-gif-creator` | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make me a GIF of X… |
 | [sleep-shift-autopilot](skills/sleep-shift-autopilot/SKILL.md) · `$sleep-shift-autopilot` | Autonomous overnight & away-from-keyboard execution workflow. Trigger immediately whenever the user says they are going to sleep ('我睡觉了', '去睡了', '先睡了', '睡醒汇报', 'going to sleep') alongside pre-sleep requests.… |
 | [stitch-design-taste](skills/stitch-design-taste/SKILL.md) · `$stitch-design-taste` | Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules. |
