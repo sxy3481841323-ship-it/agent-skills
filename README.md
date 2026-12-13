@@ -1,5 +1,7 @@
 # 跨项目 Agent Skills
 
+> 🧭 更多项目与动态见 [个人主页](https://github.com/sxy3481841323-ship-it) · [📡 野生 AI 雷达](https://sxy3481841323-ship-it.github.io/ai-pulse-radar/) · [🐶 布鲁斯 3D](https://www.brucehappinessclub.top)
+
 一个独立维护的共享技能库，供 Codex、Antigravity、Claude Code、Gemini CLI 和其他支持 `SKILL.md` 的工具复用。它与各项目平级，项目继续维护自己的业务规则。
 
 完整技能清单见 [CATALOG.md](CATALOG.md)，程序化入口见 [registry.json](registry.json)，所有 AI 应先阅读 [AGENTS.md](AGENTS.md)。
