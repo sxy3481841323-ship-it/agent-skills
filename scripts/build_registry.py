@@ -40,15 +40,17 @@ def metadata(path):
 
 
 def category(name):
+    if re.search(r"find-skills|security-audit|collab|autopilot|shared-creative-skills", name):
+        return "效率工具、安全与协作"
+    if re.search(r"threejs|3d|spline|blender|archviz|shader|webgl", name):
+        return "3D、材质与交互场景"
     if re.search(r"brainstorm|inventor|product-design|design-thinking|emotion|creative|psychology", name):
         return "创意发散与产品构思"
     if re.search(r"game|phaser|level|camera|input|audio-design|dialogue", name):
         return "游戏玩法、镜头与声效"
-    if re.search(r"threejs|3d|spline", name):
-        return "3D、材质与交互场景"
     if re.search(r"animat|motion|gesture|choreograph|scroll", name):
         return "动效、手势与空间叙事"
-    if re.search(r"art|canvas|poster|image|scientific|slide|brand|theme|logo|color|typograph|font", name):
+    if re.search(r"art|canvas|poster|image|scientific|slide|pptx|presentation|storytelling|speaking|brand|theme|logo|color|typograph|font|sticker|illustration", name):
         return "视觉艺术、品牌与演示"
     return "界面设计与审美打磨"
 
