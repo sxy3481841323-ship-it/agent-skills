@@ -1,6 +1,6 @@
 # 共享技能目录
 
-共 142 项；源文件统一位于 `skills/<name>/`。点击名称读取完整说明，所有配套文件均保存在同一目录。
+共 151 项；源文件统一位于 `skills/<name>/`。点击名称读取完整说明，所有配套文件均保存在同一目录。
 
 如技能需要第三方 API、软件或账号，需在实际使用时单独满足；保存或安装本库不会调用这些服务。
 
@@ -31,6 +31,7 @@
 | [threejs-lighting](skills/threejs-lighting/SKILL.md) · `$threejs-lighting` | Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when adding or tuning lights, fixing shadow acne, setting u… |
 | [threejs-loaders](skills/threejs-loaders/SKILL.md) · `$threejs-loaders` | Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures … |
 | [threejs-materials](skills/threejs-materials/SKILL.md) · `$threejs-materials` | Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material a… |
+| [threejs-materials-lighting](skills/threejs-materials-lighting/SKILL.md) · `$threejs-materials-lighting` | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or… |
 | [threejs-performance](skills/threejs-performance/SKILL.md) · `$threejs-performance` | Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing, batching and LOD, fill rate, shadows, CPU work per frame, shader stalls and GPU compute … |
 | [threejs-postprocessing](skills/threejs-postprocessing/SKILL.md) · `$threejs-postprocessing` | Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, … |
 | [threejs-qa-release](skills/threejs-qa-release/SKILL.md) · `$threejs-qa-release` | Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual r… |
@@ -68,6 +69,7 @@
 | [brand-perception-psychologist](skills/brand-perception-psychologist/SKILL.md) · `$brand-perception-psychologist` | Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position. |
 | [brand-vibes](skills/brand-vibes/SKILL.md) · `$brand-vibes` | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn. |
 | [canvas-design](skills/canvas-design/SKILL.md) · `$canvas-design` | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original v… |
+| [color-expert](skills/color-expert/SKILL.md) · `$color-expert` | Use when working with color naming, color theory, color spaces, color definitions, or any task involving color knowledge - palettes, ramps, gradients, conversions, accessibility, perceptual matching, pigment… |
 | [design-how-make-font](skills/design-how-make-font/SKILL.md) · `$design-how-make-font` | Fit a modifiable open typeface to aggregate reference measurements, then verify glyph coverage, spacing and web distribution. |
 | [design-how-make-logo](skills/design-how-make-logo/SKILL.md) · `$design-how-make-logo` | Develop original mark and wordmark directions from a brief, compare legibility and similarity, and prepare a reviewed asset package. |
 | [design-theme-guide](skills/design-theme-guide/SKILL.md) · `$design-theme-guide` | Design-token register: colour, typography, spacing and radius tokens with light and dark values, contrast ratio and WCAG level. Use for design system documentation. |
@@ -108,6 +110,12 @@
 | [antislop-copywriting](skills/antislop-copywriting/SKILL.md) · `$antislop-copywriting` | Copy and text skill for antislop. Use when writing or editing prose: headlines, tone, CTAs, and anti-AI-writing patterns. Load with the core. |
 | [apple-design](skills/apple-design/SKILL.md) · `$apple-design` | Apply Apple-inspired interface and motion principles to gestures, typography, depth, feedback, and accessibility on the web. |
 | [apple-oldmoney-dual-style](skills/apple-oldmoney-dual-style/SKILL.md) · `$apple-oldmoney-dual-style` | Dual-aesthetic UI & 3D spatial standard combining Old-Money architectural quiet luxury (tactile limewash/limestone boiserie, fluted walnut, Roman travertine, hand-knotted bordered silk-wool rugs, warm brass … |
+| [archviz](skills/archviz/SKILL.md) · `$archviz` | Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP. |
+| [blender-asset-qa](skills/blender-asset-qa/SKILL.md) · `$blender-asset-qa` | Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery. |
+| [blender-lighting](skills/blender-lighting/SKILL.md) · `$blender-lighting` | Light Blender scenes professionally — three-point setups, HDRI environments, studio/cinematic/dramatic configurations, light groups, color temperature, soft vs hard shadows. Use whenever the user asks to "li… |
+| [blender-materials](skills/blender-materials/SKILL.md) · `$blender-materials` | Create and assign PBR materials in Blender via Principled BSDF — metals, glass, plastic, fabric, skin, organics. Covers physically-based material recipes with real-world values, Coat layer (varnish/car paint… |
+| [blender-modeling](skills/blender-modeling/SKILL.md) · `$blender-modeling` | Create and edit 3D meshes in Blender — primitives, hard-surface modeling, mesh operators, modifier stacks (Bevel, Subdivision, Boolean, Mirror, Array, Solidify), bmesh-level edits, retopology basics. Use whe… |
+| [blender-uv-texturing](skills/blender-uv-texturing/SKILL.md) · `$blender-uv-texturing` | UV unwrap, atlas-map, project textures, use alpha decals, bake maps/lightmaps, and prepare texture-driven Blender assets for glTF/GLB export. Use whenever the user provides texture packs, texture atlases, de… |
 | [break-ui](skills/break-ui/SKILL.md) · `$break-ui` | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — the… |
 | [build-design](skills/build-design/SKILL.md) · `$build-design` | Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components. |
 | [ckw-design](skills/ckw-design/SKILL.md) · `$ckw-design` | Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (components, pages, dashboards, React/Vue/HTML-CSS) or when the user says "m… |
@@ -160,6 +168,7 @@
 | 技能与调用名 | 用途 |
 | --- | --- |
 | [audio-design](skills/audio-design/SKILL.md) · `$audio-design` | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixi… |
+| [blender-cameras](skills/blender-cameras/SKILL.md) · `$blender-cameras` | Set up Blender cameras with cinematic intent — focal length, depth of field (f-stop / focus object), composition (rule of thirds, leading lines), animated cameras (orbit, dolly, push-in), tracking constraint… |
 | [build-game-audio-feedback](skills/build-game-audio-feedback/SKILL.md) · `$build-game-audio-feedback` | Design or implement responsive audio feedback for a Three.js or web game. Use for action sounds, combat layers, music states, spatial audio, mix priorities, mute controls, accessibility, mobile audio unlock,… |
 | [build-ultra-realistic-game-interiors](skills/build-ultra-realistic-game-interiors/SKILL.md) · `$build-ultra-realistic-game-interiors` | Build or refine photoreal, walkable first-person interiors in Three.js. Use for the worn cyberpunk look of Nocturne Hotel, for rooms that lose realism when the camera moves, or for a reference-matched 9/10 p… |
 | [camera-systems](skills/camera-systems/SKILL.md) · `$camera-systems` | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, … |
